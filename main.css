@@ -86,7 +86,9 @@ border: 4px;
 }
 
 .gridcontainer div {
-  background-color: #f1f1f1;
+  /* background-color: #f1f1f1; */
+    background-image: url(./images/bwbg2.png);
+
   border: 1px solid black;
   padding: 10px;
   font-size: 30px;
