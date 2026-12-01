@@ -12,9 +12,10 @@ html {
   /* background: url(images/abcdeformed.background.3.png) no-repeat center center fixed;  */
 
   /* background-image: linear-gradient(to bottom, white , #bebebe); */
-background-color: whitesmoke;
+/* background-color: whitesmoke; */
 
   background-size: cover;
+  background-image: url(./images/bwbg2.png);
 
 
 }
@@ -63,16 +64,22 @@ width:49vw;
 
 p {
   font-family: Arial, Helvetica, sans-serif; 
-  background-image: linear-gradient(to bottom, #bebebe , #5a5a5a);
-color:white; font-size:20px; 
+  /* background-image: linear-gradient(to bottom, #bebebe , #5a5a5a); */
+    background-image: url(./images/bwbg2.png);
+
+color: white; font-size:20px; 
 padding:20px;
+border: 4px;
+/* border-color: linear-gradient(to bottom, #bebebe , #5a5a5a); */
 }
 
 .gridcontainer {
         display: grid;
   grid-template-columns: auto auto auto;
   /* background-color: whitesmoke; */
-  background-color: white;
+  /* background-color: white; */
+  background-image: url(./images/bwbg2.png);
+  
     /* background-color:beige; */
 
   /* padding: 10px; */
@@ -186,8 +193,8 @@ align-items: center; }
 
 
 .button {
-  background-color: whitesmoke;
- /* border-color: white; */
+  /* background-color: whitesmoke; */
+ border-color: white;
  /* border-radius: px; */
  /* background-image: linear-gradient(to bottom, #bebebe , #5a5a5a); */
 
